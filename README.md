@@ -215,9 +215,6 @@ The available controls and their order may depend on the active settings and imp
 
 ## 👨‍💻 Developer & Connect
 
-<div align="center">
-
-<img src="icons/anunay-srivastava.svg" alt="Anunay Srivastava monogram" width="88">
 
 ### ANUNAY SRIVASTAVA
 
