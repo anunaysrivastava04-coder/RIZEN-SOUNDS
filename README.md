@@ -1,6 +1,3 @@
-<div align="center">
-
-<img src="icons/logo.png" alt="RIZEN-SOUNDS logo" width="112">
 
 # RIZEN-SOUNDS
 
