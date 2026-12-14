@@ -18,6 +18,8 @@
 
 ---
 
+DOWNLOAD LINK == https://github.com/anunaysrivastava04-coder/RIZEN-SOUNDS/blob/main/RIZEN-SOUNDS..zip
+
 ## 🔊 What is RIZEN-SOUNDS?
 
 **RIZEN-SOUNDS** is a Chrome extension designed to give you more control over the sound playing in your browser. Enable audio enhancement on a tab and shape its sound with a collection of processing tools—from everyday volume adjustment and equalisation to bass enhancement, spatial effects, ambience, and voice effects.
