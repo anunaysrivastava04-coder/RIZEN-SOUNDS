@@ -4,11 +4,7 @@ A Chrome extension for per-tab audio enhancement, with a sound booster, 9-band e
 
 **Developed by Anunay Srivastava**
 
-<p align="center">
-  <img src="icons/logo.png" alt="RIZEN-SOUNDS logo" width="112">
-  &nbsp;&nbsp;
-  <img src="icons/anunay-srivastava.svg" alt="Anunay Srivastava logo" width="96">
-</p>
+
 
 ## Features
 
