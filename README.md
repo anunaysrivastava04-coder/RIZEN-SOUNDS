@@ -9,7 +9,6 @@
 [![Instagram](https://img.shields.io/badge/Instagram-anunay__srivastava108-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/anunay_srivastava108)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anunay%20Srivastava-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anunay-srivastava-2638a1362/)
 
-<img src="icons/anunay-srivastava.svg" alt="Anunay Srivastava logo" width="68">
 
 **Developed by [ANUNAY SRIVASTAVA](https://github.com/anunaysrivastava04-coder)**
 
